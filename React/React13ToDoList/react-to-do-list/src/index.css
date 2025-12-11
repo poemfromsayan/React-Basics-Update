@@ -1,0 +1,121 @@
+.to-do-list {
+
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: center;
+  margin-top: 100px;
+
+}
+
+h1 {
+
+  font-size: 4rem;
+
+}
+
+button {
+
+  font-size: 1.7rem;
+  font-weight: bold;
+  padding: 10px 20px;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.5s ease;
+
+}
+
+.add-btn {
+
+  background-color: #28a745;
+
+} 
+
+.add-btn:hover {
+
+  background-color: #218838;
+
+}
+
+.remove-btn {
+
+  background-color: #c00c3c;
+
+} 
+
+.remove-btn:hover {
+
+  background-color: #e20d51;
+
+}
+
+.moveup-btn {
+
+  background-color: #2947dc;
+
+} 
+
+.moveup-btn:hover {
+
+  background-color: #425de7;
+
+} 
+
+.movedown-btn {
+
+  background-color: #b0bd22;
+
+} 
+
+.movedown-btn:hover {
+
+  background-color: #e8f40a;
+
+} 
+
+input[type="text"] {
+
+  font-size: 1.7rem;
+  color: rgb(72, 154, 226);
+  padding: 10px;
+  width: 300px;
+  margin-right: 10px;
+  border: 2px solid #ded1d1;
+  border-radius: 5px;
+
+}
+
+ol {
+
+  padding: 0;
+
+}
+
+li {
+
+  font-size: 2rem;
+  font-weight: bold;
+  padding: 15px;
+  background-color: hsl(0, 0%, 97%);
+  margin-bottom: 10px;
+  border: 3px solid #ded1d1;
+  border-radius: 3px;
+  display: flex;
+  align-items: center;
+
+}
+
+.text {
+
+  flex: 1;
+
+  /* Using flex:1 applies 3 properties at the same time, flex-grow, flex-shrink and flex basics to 1,1, 0% respectively. */
+
+}
+
+.remove-btn, .moveup-btn, .movedown-btn {
+
+  margin-left: 10px;
+  padding: 8px 12px;
+
+}

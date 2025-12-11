@@ -1,0 +1,10 @@
+.welcome-message {
+    font-size: 24px;
+    color: green;
+    font-weight: bold;
+}
+
+.login-prompt {
+    font-size: 20px;
+    color: blue;
+}
